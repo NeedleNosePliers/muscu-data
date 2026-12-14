@@ -1,0 +1,91 @@
+{
+ "date": "2026-12-14",
+ "type": "U",
+ "sets": {
+  "c-chest": [
+   {
+    "w": 10,
+    "r": 10
+   },
+   {
+    "w": 10,
+    "r": 10
+   },
+   {
+    "w": 10,
+    "r": 8
+   }
+  ],
+  "c-pull": [
+   {
+    "w": 27,
+    "r": 10
+   },
+   {
+    "w": 27,
+    "r": 12
+   },
+   {
+    "w": 27,
+    "r": 10
+   }
+  ],
+  "c-shoulder": [
+   {
+    "w": 10,
+    "r": 10
+   },
+   {
+    "w": 10,
+    "r": 10
+   },
+   {
+    "w": 10,
+    "r": 10
+   }
+  ],
+  "c-pec": [
+   {
+    "w": 39,
+    "r": 10
+   },
+   {
+    "w": 39,
+    "r": 10
+   },
+   {
+    "w": 39,
+    "r": 10
+   }
+  ],
+  "c-crunch": [
+   {
+    "w": 36,
+    "r": 10
+   },
+   {
+    "w": 36,
+    "r": 10
+   },
+   {
+    "w": 36,
+    "r": 10
+   }
+  ]
+ },
+ "notes": {
+  "c-chest": "Upper arms not the chest — fait sur la presse pectorale Skelcore chargée en disques, pas sur le développé couché",
+  "c-crunch": "Remplacé par abdominal crunch machine car machine pleine",
+  "c-curl": "Non fait machine pleine",
+  "c-pec": "Pec dec unavailable, pec fly instead",
+  "c-pull": "Néant",
+  "c-push": "Non fait machine pleine",
+  "c-row": "Non fait",
+  "c-shoulder": "More on the right arm, lower shoulder and neck"
+ },
+ "done": {
+  "_warm": true,
+  "_session": true
+ },
+ "dur": 50
+}
